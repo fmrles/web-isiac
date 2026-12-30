@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | ISIAC</title>
+  <meta name="description" content="Ponte en contacto con ISIAC. Dirección: 5 de Abril #191, Chillán, Región de Ñuble, Chile. Teléfono: +56 9 7945 4604. Presencia en Chile y Perú.">
+  <meta name="theme-color" content="#2E2A85">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230099DA'/%3E%3Ccircle cx='32' cy='32' r='19' fill='%23FFFFFF'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%232E2A85'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23FFFFFF'/%3E%3Crect x='29.5' y='36' width='5' height='26' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Barra Superior -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <a href="tel:+56979454604" class="topbar__item">
+          <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+56 9 7945 4604</span>
+        </a>
+        <a href="contacto.html#mapa" class="topbar__item topbar__address">
+          <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>5 de Abril #191, Chillán, Región de Ñuble, Chile</span>
+        </a>
+      </div>
+
+      <div class="country-switcher" role="group" aria-label="Presencia regional de ISIAC">
+        <span class="country-switcher__label">Presencia:</span>
+        <button type="button" class="country-btn is-active" data-country="CL" aria-pressed="true">Chile</button>
+        <span class="country-switcher__sep" aria-hidden="true">/</span>
+        <button type="button" class="country-btn" data-country="PE" aria-pressed="false">Perú</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Compartido -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ISIAC - Inicio">
+        <img
+          src="assets/img/logo.png"
+          alt="Logo oficial de ISIAC"
+          width="220"
+          height="60"
+          fetchpriority="high"
+          class="brand__logo"
+        >
+      </a>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="lineas-de-negocio.html" class="nav-link">Líneas de negocio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+        </ul>
+
+        <a href="contacto.html" class="btn btn--outline nav-cta is-active" aria-current="page">
+          <span>Contáctanos</span>
+          <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="menu-principal"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Encabezado de Página -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="page-hero__breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span>Contacto</span>
+        </nav>
+        <h1 id="page-title" class="page-hero__title">Contacto</h1>
+        <p class="page-hero__subtitle">
+          Conversemos sobre tu proyecto. Cuéntanos tu necesidad y nuestro equipo te responderá para evaluar la solución adecuada.
+        </p>
+      </div>
+    </section>
+
+    <!-- Formulario y Datos de Contacto -->
+    <section class="section" aria-labelledby="form-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-header section-header--compact">
+              <h2 id="form-heading" class="section-title">Envíanos un mensaje</h2>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="nombre" class="form-label">Nombre <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    class="form-input"
+                    autocomplete="name"
+                    placeholder="Tu nombre completo"
+                    required
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label for="correo" class="form-label">Correo electrónico <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    class="form-input"
+                    autocomplete="email"
+                    placeholder="nombre@empresa.cl"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="telefono" class="form-label">Teléfono <span class="optional">(opcional)</span></label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  class="form-input"
+                  autocomplete="tel"
+                  placeholder="+56 9 0000 0000"
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="mensaje" class="form-label">Mensaje <span class="required" aria-hidden="true">*</span></label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  class="form-input form-textarea"
+                  rows="5"
+                  placeholder="Describe brevemente tu proyecto o consulta"
+                  required
+                ></textarea>
+              </div>
+
+              <div>
+                <button type="submit" class="btn btn--primary">
+                  <span>Enviar mensaje</span>
+                  <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-sidebar" aria-label="Datos de contacto de ISIAC">
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg class="icon icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="info-card__title">Dirección</h3>
+                <p class="info-card__text">5 de Abril #191, Chillán, Región de Ñuble, Chile.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg class="icon icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="info-card__title">Teléfono</h3>
+                <p class="info-card__text">
+                  <a href="tel:+56979454604" class="info-card__link">+56 9 7945 4604</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg class="icon icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M2 12h20"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="info-card__title">Presencia geográfica</h3>
+                <p class="info-card__text">Chile (casa matriz en Chillán) y Perú.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Google Maps -->
+        <div class="map-wrapper" id="mapa">
+          <iframe
+            title="Ubicación de ISIAC en Google Maps: 5 de Abril 191, 3780000 Chillán, Ñuble, Chile"
+            src="https://maps.google.com/maps?q=5%20de%20Abril%20191,%203780000%20Chill%C3%A1n,%20%C3%91uble,%20Chile&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="1180"
+            height="380"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="map-iframe"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Compartido -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="footer__logo-badge" aria-label="ISIAC - Inicio">
+            <img
+              src="assets/img/logo.png"
+              alt="Logo oficial de ISIAC"
+              width="220"
+              height="60"
+              loading="lazy"
+              decoding="async"
+              class="footer__logo"
+            >
+          </a>
+          <p class="footer__desc">
+            Laboratorio de soluciones TI, desarrollo de software a medida, Business Intelligence y consultoría tecnológica.
+          </p>
+          <a href="tel:+56979454604" class="footer__contact-line">
+            <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>+56 9 7945 4604</span>
+          </a>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Sitio</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lineas-de-negocio.html">Líneas de negocio</a></li>
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Líneas de negocio</h2>
+          <ul class="footer__links">
+            <li><a href="lineas-de-negocio.html#bi">Inteligencia de negocios (BI)</a></li>
+            <li><a href="lineas-de-negocio.html#movil">Aplicaciones móviles</a></li>
+            <li><a href="lineas-de-negocio.html#software">Desarrollo de software</a></li>
+            <li><a href="lineas-de-negocio.html#consultoria">Consultoría</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Productos y ubicación</h2>
+          <ul class="footer__links">
+            <li><a href="lineas-de-negocio.html#desarrollos">Simplefrut</a></li>
+            <li><a href="lineas-de-negocio.html#desarrollos">Simplepacking</a></li>
+            <li><a href="lineas-de-negocio.html#desarrollos">Simpleqc</a></li>
+          </ul>
+          <address class="footer__address">
+            5 de Abril #191, Chillán,<br>
+            Región de Ñuble, Chile · Presencia en Perú
+          </address>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year">2026</span> ISIAC. Todos los derechos reservados.</p>
+        <p>Desarrollado para ISIAC · <a href="contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

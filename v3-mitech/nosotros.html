@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nosotros | ISIAC</title>
+  <meta name="description" content="Conoce la historia de ISIAC, nuestro equipo multidisciplinario, los rubros que atendemos en Chile y Perú, y nuestra Misión, Visión y compromisos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Barra superior corporativa -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-note" id="topbar-region-label">
+        Casa matriz en Chillán, Región de Ñuble, Chile — Operaciones en Chile y Perú.
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <a href="tel:+56979454604">+56 9 7945 4604</a>
+        </span>
+        <span class="topbar-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>5 de Abril #191, Chillán</span>
+        </span>
+        <div class="country-switcher" role="group" aria-label="Presencia regional">
+          <button type="button" class="country-btn" data-country="cl" aria-pressed="true">Chile</button>
+          <span class="country-sep" aria-hidden="true">|</span>
+          <button type="button" class="country-btn" data-country="pe" aria-pressed="false">Perú</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Encabezado principal compartido -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="ISIAC - Ir a la página de inicio">
+        <img src="assets/img/logo.png" alt="Logo oficial de ISIAC" width="147" height="40" decoding="async">
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-controls="nav-menu"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <nav class="nav-desktop" id="nav-menu" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="lineas-de-negocio.html">Líneas de negocio</a></li>
+          <li><a class="nav-link" href="nosotros.html" aria-current="page">Sobre Nosotros</a></li>
+        </ul>
+        <a class="btn btn-primary header-cta" href="contacto.html">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="contenido-principal">
+    <!-- Encabezado de página -->
+    <section class="page-header" aria-labelledby="about-page-title">
+      <div class="container">
+        <div class="page-header-inner">
+          <nav aria-label="Ruta de navegación">
+            <ol class="breadcrumb">
+              <li><a href="index.html">Inicio</a></li>
+              <li aria-hidden="true">/</li>
+              <li aria-current="page">Sobre Nosotros</li>
+            </ol>
+          </nav>
+          <span class="eyebrow eyebrow-light">Quiénes somos</span>
+          <h1 id="about-page-title">Sobre ISIAC</h1>
+          <p>
+            Somos una empresa innovadora, fuertemente focalizada en ofrecer un laboratorio de soluciones TI para los distintos tipos de industrias y negocios, con presencia en Chile y Perú.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Historia e Identidad -->
+    <section class="section section-white" aria-labelledby="historia-title">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-copy">
+            <h2 class="section-title" id="historia-title">
+              Tecnología eficiente, efectiva y segura para <span class="text-accent">facilitar tus decisiones</span>
+            </h2>
+            <p>
+              Somos ISIAC, una empresa formada para la creación, desarrollo e implementación de softwares a medida para distintos rubros de la actividad económica nacional: sector agrícola, educación, alimentos, retail y servicios.
+            </p>
+            <p>
+              Entregamos soluciones informáticas eficientes, efectivas y seguras que facilitan la toma de decisiones en la cadena productiva, en el ámbito administrativo y a nivel gerencial, siempre bajo una filosofía de mejora continua y altos estándares de calidad.
+            </p>
+            <p>
+              Desde nuestra casa matriz en Chillán, Región de Ñuble, acompañamos a organizaciones de distintos tamaños en Chile y Perú con un enfoque 100% integral.
+            </p>
+          </div>
+
+          <div class="about-pillars" aria-label="Enfoque corporativo de ISIAC">
+            <article class="pillar-card pillar-card-accent">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3>Calidad y seguridad</h3>
+              <p>Soluciones diseñadas bajo altos estándares técnicos y filosofía permanente de mejora continua.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                </svg>
+              </div>
+              <h3>Cadena productiva</h3>
+              <p>Aportamos visibilidad y control desde las operaciones en terreno hasta la administración.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+              </div>
+              <h3>Solución 100% integral</h3>
+              <p>Combinamos desarrollo de software, inteligencia de negocios, aplicaciones móviles y consultoría.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <h3>Alcance regional</h3>
+              <p>Casa matriz en Chillán y operaciones activas para empresas en Chile y Perú.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rubros atendidos -->
+    <section class="section section-light" aria-labelledby="rubros-title">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <h2 class="section-title" id="rubros-title">
+            Rubros de la actividad <span class="text-accent">económica nacional</span>
+          </h2>
+          <p class="section-lead">
+            Diseñamos e implementamos software a medida y consultoría tecnológica adaptada a los desafíos operativos de cinco sectores clave.
+          </p>
+        </div>
+
+        <ul class="industries-grid">
+          <li class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22V12"/>
+                <path d="M12 12C12 7 7 4 3 4c0 5 3 8 9 8z"/>
+                <path d="M12 12c0-5 5-8 9-8 0 5-3 8-9 8z"/>
+              </svg>
+            </div>
+            <h3>Sector agrícola</h3>
+            <p>Soluciones propias y a medida para campo, packing y control de calidad.</p>
+          </li>
+
+          <li class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3>Educación</h3>
+            <p>Plataformas de gestión, seguimiento y apoyo tecnológico para instituciones educativas.</p>
+          </li>
+
+          <li class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3>Alimentos</h3>
+            <p>Control de procesos, trazabilidad productiva e inteligencia de datos en planta.</p>
+          </li>
+
+          <li class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+              </svg>
+            </div>
+            <h3>Retail</h3>
+            <p>Sistemas administrativos, control presupuestario y analítica comercial.</p>
+          </li>
+
+          <li class="industry-card">
+            <div class="industry-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+            </div>
+            <h3>Servicios</h3>
+            <p>Digitalización de procesos, gestión de proyectos y soporte informático continuo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Nuestro Equipo -->
+    <section class="section section-white" aria-labelledby="equipo-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="equipo-title">
+            Talento multidisciplinario con <span class="text-accent">vanguardismo tecnológico</span>
+          </h2>
+          <p class="section-lead">
+            Contamos con un equipo multidisciplinario y dinámico enfocado en el intercambio de conocimientos, educación continua, pensamiento innovador y vanguardismo tecnológico.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <h3>Socios fundadores</h3>
+            <p>
+              Nuestros socios fundadores cuentan con vasta experiencia en Gestión, Informática y Operaciones, lo que permite traducir los desafíos reales del negocio en arquitecturas tecnológicas claras y sostenibles.
+            </p>
+          </article>
+
+          <article class="team-card">
+            <h3>Profesionales especializados</h3>
+            <p>
+              Trabajamos junto a profesionales con especializaciones y certificaciones TI, gestión de operaciones y desarrollo de negocios, comprometidos con la actualización constante y la entrega de valor estratégico.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Misión, Visión y Compromisos / Valores -->
+    <section class="section section-light" aria-labelledby="mv-title">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <h2 class="section-title" id="mv-title">
+            Misión, Visión y <span class="text-accent">nuestros compromisos</span>
+          </h2>
+        </div>
+
+        <div class="mv-grid">
+          <article class="mv-card">
+            <span class="eyebrow">Nuestra Misión</span>
+            <h2>Entender cada desafío para entregar la mejor solución</h2>
+            <p>
+              Entender los problemas de nuestros clientes, aportándoles la mejor solución tecnológica disponible.
+            </p>
+          </article>
+
+          <article class="mv-card mv-card-dark">
+            <span class="eyebrow eyebrow-light">Nuestra Visión</span>
+            <h2>Proyección regional de liderazgo en software</h2>
+            <p>
+              Ser la empresa de software más grande de Sudamérica.
+            </p>
+          </article>
+        </div>
+
+        <div class="values-grid" aria-label="Valores y compromisos de ISIAC">
+          <article class="value-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Procesos</h3>
+              <p>Gestionar todos nuestros procesos y proyectos de manera eficiente y oportuna.</p>
+            </div>
+          </article>
+
+          <article class="value-card value-card-accent">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Confianza</h3>
+              <p>Desarrollar relaciones a largo plazo con nuestros socios estratégicos y clientes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de Clientes -->
+    <section class="clients-section" aria-labelledby="clients-nosotros-title">
+      <div class="container">
+        <div class="clients-header">
+          <h2 id="clients-nosotros-title">Clientes que confían en nosotros</h2>
+        </div>
+
+        <ul class="clients-grid">
+          <li class="client-item">
+            <div class="client-logo-box">
+              <img src="assets/img/carsol-logo.png" alt="Logo de CarSol" width="176" height="176" loading="lazy" decoding="async">
+            </div>
+            <span class="client-caption">CarSol</span>
+          </li>
+          <li class="client-item">
+            <div class="client-logo-box">
+              <img src="assets/img/cct-logo.png" alt="Logo de CCT Capacita" width="176" height="176" loading="lazy" decoding="async">
+            </div>
+            <span class="client-caption">CCT Capacita</span>
+          </li>
+          <li class="client-item">
+            <div class="client-logo-box">
+              <img src="assets/img/inia-logo.png" alt="Logo de INIA, Ministerio de Agricultura de Chile" width="176" height="176" loading="lazy" decoding="async">
+            </div>
+            <span class="client-caption">INIA · Ministerio de Agricultura</span>
+          </li>
+          <li class="client-item">
+            <div class="client-logo-box">
+              <img src="assets/img/logo-vientosur-1.png" alt="Logo de Viento Sur Ltda." width="176" height="176" loading="lazy" decoding="async">
+            </div>
+            <span class="client-caption">Viento Sur Ltda.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Banner CTA -->
+    <section class="cta-band" aria-labelledby="cta-nosotros-title">
+      <div class="container">
+        <div class="cta-box cta-box-simple">
+          <div class="cta-content">
+            <span class="eyebrow eyebrow-light">Trabajemos juntos</span>
+            <h2 id="cta-nosotros-title">Somos el Laboratorio TI ideal para cualquier tipo de negocios</h2>
+            <p>¿Aún con dudas? Conversa directamente con nuestro equipo sobre las necesidades de tu empresa.</p>
+          </div>
+          <div class="cta-content">
+            <a class="btn btn-white" href="contacto.html">Haz clic aquí</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer corporativo compartido -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="ISIAC - Inicio">
+            <img src="assets/img/logo.png" alt="Logo oficial de ISIAC" width="147" height="40" loading="lazy" decoding="async">
+          </a>
+          <p>
+            Laboratorio de soluciones TI, desarrollo de software a medida, Business Intelligence y consultoría tecnológica con presencia en Chile y Perú.
+          </p>
+          <ul class="footer-contact-list">
+            <li>5 de Abril #191, Chillán, Región de Ñuble, Chile</li>
+            <li><a href="tel:+56979454604">+56 9 7945 4604</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Líneas de negocio</h3>
+          <ul class="footer-links">
+            <li><a href="lineas-de-negocio.html#bi">Inteligencia de negocios (BI)</a></li>
+            <li><a href="lineas-de-negocio.html#movil">Aplicaciones móviles</a></li>
+            <li><a href="lineas-de-negocio.html#software">Desarrollo de software</a></li>
+            <li><a href="lineas-de-negocio.html#consultoria">Consultoría TI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Desarrollos propios</h3>
+          <ul class="footer-links">
+            <li><a href="lineas-de-negocio.html#simplefrut">Simplefrut</a></li>
+            <li><a href="lineas-de-negocio.html#simplepacking">Simplepacking</a></li>
+            <li><a href="lineas-de-negocio.html#simpleqc">Simpleqc</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Empresa</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lineas-de-negocio.html">Líneas de negocio</a></li>
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ISIAC. Todos los derechos reservados.</span>
+        <span>Desarrollado para ISIAC · Chile y Perú</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
