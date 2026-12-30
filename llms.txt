@@ -1,0 +1,20 @@
+# ISIAC — Laboratorio de soluciones TI
+
+> Laboratorio de soluciones TI en Chillán, Región de Ñuble (5 de Abril #191). Teléfono: +56 9 7945 4604.
+> Mensaje central: «¿Tienes una idea? ¡Te ayudamos a hacerla realidad!».
+
+## Líneas de trabajo
+- Inteligencia de negocios: https://isiac.cl/servicios/inteligencia-de-negocios/ (minería de datos, reporting a medida con QlikView, QlikSense, Power BI y Tableau, KPI, análisis predictivo y Datawarehouse)
+- Desarrollo de aplicaciones móviles: https://isiac.cl/servicios/aplicaciones-moviles/ (iOS, Android, Windows y otras plataformas)
+- Desarrollo de software: https://isiac.cl/servicios/desarrollo-de-software/ (PHP, Python, Ruby on Rails, .NET, Java, MySQL y otros lenguajes; software paquete, a medida y mejora de heredados)
+- Consultoría: https://isiac.cl/servicios/consultoria/ (gestión de proyectos y procesos, control de gestión y externalización de soporte informático)
+
+## Productos propios
+- Simplefrut: software de gestión agrícola
+- Simplepacking: software de gestión de packing de fruta
+- Simpleqc: software de control de calidad de fruta
+
+## Empresa
+- Misión: entender los problemas de los clientes y orientarlos en inteligencia de negocios, aplicaciones móviles, software y consultoría.
+- Visión: ser la empresa de software más grande de Sudamérica.
+- Clientes nombrados: Carsol, CCT, INIA y Vientosur.
