@@ -1,0 +1,20 @@
+RewriteEngine On
+Options -Indexes
+
+# Página de error personalizada
+ErrorDocument 404 /404.html
+
+# Redirección básica para quitar extensión .html si se solicita sin ella
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
+
+# Cabeceras básicas de caché para activos estáticos
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
