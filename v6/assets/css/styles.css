@@ -1,0 +1,60 @@
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #0B1220;
+  background-color: #EDF4FA;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+}
+
+.fade-in {
+  animation: fadeIn 0.28s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero con identidad cromática del logo ISIAC (azul marino -> índigo + retícula sutil) */
+.subtle-grid {
+  background-color: #0B1B36;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(135deg, #0B1B36 0%, #162B54 55%, #242A68 100%);
+  background-size: 48px 48px, 48px 48px, 100% 100%;
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Pestaña activa en Suite AgroTech */
+.agro-tab[data-active="true"] {
+  background: linear-gradient(135deg, #0B1B36 0%, #242A68 100%);
+  color: #FFFFFF;
+  border-color: #242A68;
+}
+
+.agro-tab[data-active="true"] .agro-tab-sub {
+  color: #7DD3FC;
+}
+
+.agro-tab[data-active="true"] .agro-tab-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.agro-tab .agro-tab-arrow {
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: all 0.18s ease;
+}
+
+/* Efecto de zoom sutil en imágenes Bento */
+.bento-card img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.bento-card:hover img {
+  transform: scale(1.03);
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página no encontrada | ISIAC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0B1B36',
+              indigo: '#242A68',
+              blue: '#0095D9',
+              blueDark: '#0077B3',
+              cyan: '#0EA5E9',
+              soft: '#EDF4FA',
+              tint: '#E1ECF6',
+              border: '#C9D9E8',
+              ink: '#0B1220',
+              slate: '#334155'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="bg-slate-50 text-brand-ink min-h-screen flex items-center justify-center p-6">
+  <div class="max-w-md w-full bg-white border border-brand-border rounded-2xl p-8 text-center space-y-4">
+    <p class="text-sm font-bold text-brand-blue">Error 404</p>
+    <h1 class="text-2xl font-bold text-brand-navy">Página no encontrada</h1>
+    <p class="text-sm text-slate-600">La dirección que buscas no existe o fue movida.</p>
+    <div class="pt-2">
+      <a href="/index.html" class="inline-block bg-brand-navy hover:bg-slate-800 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors">Volver al inicio</a>
+    </div>
+  </div>
+</body>
+</html>

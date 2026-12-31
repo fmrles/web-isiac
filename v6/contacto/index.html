@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | ISIAC</title>
+  <meta name="description" content="Ponte en contacto con ISIAC en Chillán, Ñuble, Chile para evaluar tu proyecto de software o consultoría TI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0B1B36',
+              indigo: '#242A68',
+              blue: '#0095D9',
+              blueDark: '#0077B3',
+              cyan: '#0EA5E9',
+              soft: '#EDF4FA',
+              tint: '#E1ECF6',
+              border: '#C9D9E8',
+              ink: '#0B1220',
+              slate: '#334155'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-brand-soft text-brand-ink antialiased overflow-x-hidden">
+  <header class="sticky top-0 z-50 bg-brand-navy/95 backdrop-blur-md border-b border-white/10 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="../index.html" class="flex items-center gap-2.5 focus:outline-none">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="8" fill="#0095D9" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1.5"/>
+            <circle cx="18" cy="17" r="7.5" stroke="#38BDF8" stroke-width="2.2"/>
+            <circle cx="18" cy="17" r="2.6" fill="#FFFFFF"/>
+            <line x1="18" y1="20" x2="18" y2="29" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <span class="font-display font-bold text-lg tracking-tight text-white">ISIAC</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7">
+          <a href="../index.html" class="text-sm font-semibold text-white hover:text-sky-300 transition-colors" data-i18n="nav_home">Inicio</a>
+          <div class="relative group">
+            <a href="../servicios/index.html" class="flex items-center gap-1 text-sm font-medium text-slate-200 hover:text-white transition-colors py-2">
+              <span data-i18n="nav_services">Servicios</span>
+              <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <div class="absolute left-0 top-full pt-1 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
+              <div class="bg-white border border-brand-border rounded-xl p-1.5 shadow-sm">
+                <a href="../servicios/inteligencia-de-negocios/index.html" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue transition-colors" data-i18n="srv_bi_title">Inteligencia de Negocios</a>
+                <a href="../servicios/desarrollo-de-software/index.html" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue transition-colors" data-i18n="srv_soft_title">Desarrollo de Software</a>
+                <a href="../servicios/desarrollo-apps-moviles/index.html" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue transition-colors" data-i18n="srv_mob_title">Desarrollo de Apps Móviles</a>
+                <a href="../servicios/consultoria-ti/index.html" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue transition-colors" data-i18n="srv_cons_title">Consultoría TI</a>
+              </div>
+            </div>
+          </div>
+          <a href="../productos/index.html" class="text-sm font-medium text-slate-200 hover:text-white transition-colors" data-i18n="nav_products">Productos</a>
+          <a href="../nosotros/index.html" class="text-sm font-medium text-slate-200 hover:text-white transition-colors" data-i18n="nav_about">Nosotros</a>
+          <a href="../contacto/index.html" class="text-sm font-medium text-slate-200 hover:text-white transition-colors" data-i18n="nav_contact">Contacto</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <div class="flex items-center border border-white/15 rounded-lg p-0.5 text-xs font-semibold bg-white/10">
+            <button id="btn-lang-es" onclick="setLanguage('es')" class="px-2 py-1 rounded-md bg-brand-blue text-white transition-colors">ES</button>
+            <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2 py-1 rounded-md text-slate-200 hover:text-white transition-colors">EN</button>
+          </div>
+          <a href="../contacto/index.html" class="bg-brand-blue hover:bg-brand-blueDark text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors">
+            <span data-i18n="nav_cta">Hablemos</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 md:hidden">
+          <button id="btn-lang-mobile" onclick="setLanguage(currentLang === 'es' ? 'en' : 'es')" class="px-2.5 py-1.5 rounded-lg border border-white/20 text-xs font-semibold text-white bg-white/10">ES</button>
+          <button onclick="toggleMobileMenu()" aria-label="Abrir menú" class="p-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-brand-border px-4 py-3 space-y-1">
+      <a href="../index.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-brand-ink hover:bg-slate-50" data-i18n="nav_home">Inicio</a>
+      <div class="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-slate-400" data-i18n="nav_services">Servicios</div>
+      <a href="../servicios/inteligencia-de-negocios/index.html" class="block px-5 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue" data-i18n="srv_bi_title">Inteligencia de Negocios</a>
+      <a href="../servicios/desarrollo-de-software/index.html" class="block px-5 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue" data-i18n="srv_soft_title">Desarrollo de Software</a>
+      <a href="../servicios/desarrollo-apps-moviles/index.html" class="block px-5 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue" data-i18n="srv_mob_title">Desarrollo de Apps Móviles</a>
+      <a href="../servicios/consultoria-ti/index.html" class="block px-5 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-blue" data-i18n="srv_cons_title">Consultoría TI</a>
+      <a href="../productos/index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-brand-ink hover:bg-slate-50" data-i18n="nav_products">Productos</a>
+      <a href="../nosotros/index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-brand-ink hover:bg-slate-50" data-i18n="nav_about">Nosotros</a>
+      <a href="../contacto/index.html" class="block w-full mt-2 bg-brand-navy hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2.5 rounded-full text-center" data-i18n="nav_cta">Hablemos</a>
+    </div>
+  </header>
+  <main class="py-12 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-widest text-brand-blue">Atención B2B</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-brand-navy mt-1.5">Contacto</h1>
+      <p class="text-slate-600 mt-2 max-w-2xl">Completa el formulario o escríbenos directamente por teléfono o WhatsApp para coordinar una conversación.</p>
+    </div>
+  </main>
+  <footer id="contacto" class="bg-brand-tint border-t border-brand-border pt-16 pb-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-14 border-b border-brand-border items-stretch">
+        <!-- Tarjeta blanca del formulario -->
+        <div class="lg:col-span-7 bg-white border border-brand-border rounded-2xl p-7 sm:p-9">
+          <p class="text-xs font-semibold uppercase tracking-widest text-brand-blue" data-i18n="contact_eyebrow">Contacto</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy mt-1.5 mb-6" data-i18n="contact_title">Hablemos de tu proyecto</h2>
+
+          <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-slate-700 mb-1" data-i18n="form_name">Nombre</label>
+                <input type="text" required placeholder="Tu nombre completo" class="w-full bg-slate-50 focus:bg-white border border-brand-border focus:border-brand-blue rounded-lg px-3.5 py-2.5 text-sm text-brand-ink focus:outline-none transition-colors">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-slate-700 mb-1" data-i18n="form_email">Correo</label>
+                <input type="email" required placeholder="nombre@empresa.cl" class="w-full bg-slate-50 focus:bg-white border border-brand-border focus:border-brand-blue rounded-lg px-3.5 py-2.5 text-sm text-brand-ink focus:outline-none transition-colors">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-slate-700 mb-1" data-i18n="form_phone">Teléfono</label>
+                <input type="tel" placeholder="+56 9 1234 5678" class="w-full bg-slate-50 focus:bg-white border border-brand-border focus:border-brand-blue rounded-lg px-3.5 py-2.5 text-sm text-brand-ink focus:outline-none transition-colors">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-slate-700 mb-1" data-i18n="form_service">¿Qué necesitas resolver?</label>
+                <select id="service-select" class="w-full bg-slate-50 focus:bg-white border border-brand-border focus:border-brand-blue rounded-lg px-3.5 py-2.5 text-sm text-brand-ink focus:outline-none transition-colors">
+                  <option value="Inteligencia de Negocios">Inteligencia de Negocios</option>
+                  <option value="Desarrollo de Software">Desarrollo de Software</option>
+                  <option value="Desarrollo de Apps Móviles">Desarrollo de Apps Móviles</option>
+                  <option value="Consultoría TI">Consultoría TI</option>
+                  <option value="Suite AgroTech">Suite AgroTech</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-slate-700 mb-1" data-i18n="form_msg">Mensaje</label>
+              <textarea rows="4" required placeholder="Cuéntanos brevemente tu requerimiento..." class="w-full bg-slate-50 focus:bg-white border border-brand-border focus:border-brand-blue rounded-lg px-3.5 py-2.5 text-sm text-brand-ink focus:outline-none resize-none transition-colors"></textarea>
+            </div>
+
+            <button type="submit" class="bg-brand-navy hover:bg-slate-800 text-white font-semibold px-6 py-3 rounded-lg transition-colors text-sm w-full sm:w-auto">
+              <span data-i18n="form_cta">Enviar mensaje</span>
+            </button>
+
+            <div id="form-success" class="hidden rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 px-4 py-3 text-sm">
+              Mensaje enviado correctamente. Nos pondremos en contacto contigo a la brevedad.
+            </div>
+          </form>
+        </div>
+
+        <!-- Tarjeta oscura con datos directos y mapa -->
+        <div class="lg:col-span-5 bg-brand-navy text-white rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
+          <div class="space-y-5">
+            <div>
+              <h3 class="font-display text-lg font-bold">Información de contacto</h3>
+              <p class="text-xs text-slate-300 mt-1">Atención a empresas B2B y sector AgroTech.</p>
+            </div>
+            <div class="space-y-3.5 text-sm border-t border-white/10 pt-5">
+              <div>
+                <div class="text-xs text-slate-400">Dirección</div>
+                <div class="font-medium text-white mt-0.5">5 de Abril #191, Chillán, Ñuble</div>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400">Teléfono</div>
+                <a href="tel:+56979454604" class="font-medium text-sky-300 hover:text-sky-200 mt-0.5 inline-block">+56 9 7945 4604</a>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400">Correo</div>
+                <a href="mailto:contacto@isiac.cl" class="font-medium text-sky-300 hover:text-sky-200 mt-0.5 inline-block">contacto@isiac.cl</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full h-48 rounded-xl overflow-hidden border border-white/10 bg-slate-800">
+            <iframe
+              title="Mapa ISIAC Chillán"
+              class="w-full h-full"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=5%20de%20Abril%20191,%20Chill%C3%A1n,%20%C3%91uble,%20Chile&t=&z=15&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>© 2026 ISIAC. Todos los derechos reservados.</div>
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="../servicios/inteligencia-de-negocios/index.html" class="hover:text-brand-navy">Inteligencia de Negocios</a>
+          <a href="../servicios/desarrollo-de-software/index.html" class="hover:text-brand-navy">Desarrollo de Software</a>
+          <a href="../servicios/desarrollo-apps-moviles/index.html" class="hover:text-brand-navy">Apps Móviles</a>
+          <a href="../servicios/consultoria-ti/index.html" class="hover:text-brand-navy">Consultoría TI</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsapp-float"
+     href="https://wa.me/56979454604?text=Hola%20ISIAC,%20les%20escribo%20desde%20la%20página%20de%20Contacto%20y%20me%20gustaría%20consultar%20por%20sus%20servicios."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp"
+     class="fixed bottom-5 right-5 z-50 w-12 h-12 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-md flex items-center justify-center transition-colors">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.086.289.13.332.202.043.073.043.423-.101.827z"/><path d="M12 2C6.486 2 2 6.486 2 12c0 1.82.49 3.524 1.345 4.991L2 22l5.158-1.353A9.948 9.948 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18a7.95 7.95 0 01-4.061-1.112l-.291-.173-3.016.791.805-2.941-.19-.301A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg>
+  </a>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
