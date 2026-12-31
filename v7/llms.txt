@@ -1,0 +1,36 @@
+# ISIAC
+
+> Laboratorio de soluciones TI en Chillán, Región de Ñuble. Creación, desarrollo e implementación de software a medida.
+
+ISIAC es una empresa de software formada para la creación, desarrollo e implementación de software a medida.
+Dirección: 5 de Abril #191, Chillán, Ñuble. Teléfono: +56 9 7945 4604.
+
+## Misión
+Nuestra misión es entender los problemas de nuestros clientes, aportándoles la mejor solución tecnológica disponible.
+
+## Visión
+Ser la empresa de software más grande de Sudamérica.
+
+## Valores
+- Procesos: gestionar todos nuestros procesos y proyectos de manera eficiente y oportuna.
+- Confianza: desarrollar relaciones a largo plazo con nuestros socios estratégicos y clientes.
+
+## Cuatro líneas de trabajo
+- Inteligencia de negocios: minería de datos interna y externa, reporting a medida (QlikView, QlikSense, Power BI, Tableau), confección de KPI, análisis predictivo (machine learning) y servicios de Datawarehouse.
+- Desarrollo de aplicaciones móviles: aplicaciones personalizadas y empresariales de alto rendimiento para iOS, Android, Windows y otras plataformas.
+- Desarrollo de software: software paquete, desarrollo a medida o mejora de desarrollos heredados en PHP, Python, Ruby on Rails, .NET, Java, MySQL y otros lenguajes.
+- Consultoría: Gestión de Proyectos, Gestión de Procesos, Control de Gestión (Balanced Scorecard o CMI, costos y presupuestos) y externalización de soporte informático.
+
+## Productos para el sector agrícola
+- Simplefrut: Software de Gestión Agrícola.
+- Simplepacking: Software de Gestión Packing de Fruta.
+- Simpleqc: Software de Control de Calidad de Fruta.
+
+## Sectores de experiencia
+Agrícola, educación, alimentos, retail y servicios.
+
+## Clientes mencionados en el sitio
+Carsol, CCT, INIA, Vientosur.
+
+## Contacto
+Formulario de demostración en /contacto/ y teléfono +56 9 7945 4604.
