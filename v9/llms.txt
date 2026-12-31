@@ -1,0 +1,26 @@
+# ISIAC
+
+> Laboratorio de soluciones TI en Chillán, Región de Ñuble, Chile. Desarrolla software empresarial, aplicaciones móviles, herramientas de análisis de datos y soluciones AgroTech.
+
+## Sitio y servicios
+
+- [Inicio](https://isiac.cl/): selector de servicios, etapas de la operación frutícola, industrias, clientes y contacto.
+- [Inteligencia de Negocios](https://isiac.cl/inteligencia-de-negocios/): informes, Data Warehouse, minería de datos, indicadores y analítica predictiva.
+- [Desarrollo de Apps Móviles](https://isiac.cl/desarrollo-apps-moviles/): iOS, Android, registro sin conexión e integración con GPS y ERP.
+- [Desarrollo de Software](https://isiac.cl/desarrollo-de-software/): sistemas a medida, modernización, integración de ERP, nube y APIs.
+- [Consultoría TI](https://isiac.cl/consultoria-ti/): proyectos, procesos BPMN, cuadros de mando y soporte.
+- [English](https://isiac.cl/?lang=en): English version.
+
+## Suite AgroTech
+
+- [Productos de ISIAC](https://isiac.cl/#productos): Simplefrut para gestión agrícola, Simplepacking para embalaje, SimpleQC para calidad y SimpleBUS para transporte.
+- [Simplefrut](https://simplefrut.cl/): sitio externo de la suite.
+
+## Contacto
+
+- [Solicitar diagnóstico](https://isiac.cl/#contacto)
+- [Correo](mailto:contacto@isiac.cl)
+- [Teléfono](tel:+56979454604)
+- 5 de Abril #191, Chillán, Región de Ñuble, Chile.
+
+Las páginas de servicio describen situaciones habituales y resultados esperados en la operación.
